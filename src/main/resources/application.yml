@@ -32,5 +32,4 @@ spring:
         - id: auth-service
           uri: http://auth-service:8082
           predicates:
-            - Path=/api/auth/**
-            - Path=/users/**
+            - Path=/api/auth/**,/users/**
