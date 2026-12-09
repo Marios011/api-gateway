@@ -1,8 +1,9 @@
 server:
   port: 9000
 
-security:jwt:secret-key: Cce5EE3Yn45WTbfJaXm6LufizNqnz0W9hve+7NzZzVU=
-
+security:
+  jwt:
+    secret-key: Cce5EE3Yn45WTbfJaXm6LufizNqnz0W9hve+7NzZzVU=
 spring:
   cloud:
     gateway:

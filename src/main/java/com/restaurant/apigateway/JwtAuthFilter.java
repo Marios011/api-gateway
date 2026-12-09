@@ -63,7 +63,7 @@ public class JwtAuthFilter implements GlobalFilter, Ordered {
         if (path.startsWith("/api/orders")) return read ? (admin || waiter) : waiter;
         if (path.startsWith("/api/tables") || path.startsWith("/api/products")) return read || admin;
         if (path.startsWith("/api/auth/signup") || path.startsWith("/users")) return admin;
-        return true; // e.g. /api/auth/profile: any valid token
+        return true;
     }
 
     private Mono<Void> reject(ServerWebExchange exchange, HttpStatus status) {
