@@ -3,7 +3,7 @@ server:
 
 security:
   jwt:
-    secret-key: Cce5EE3Yn45WTbfJaXm6LufizNqnz0W9hve+7NzZzVU=
+    secret-key: ${JWT_SECRET_KEY}
 spring:
   cloud:
     gateway:
